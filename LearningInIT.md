@@ -15,9 +15,13 @@ The following "Fish Model" is an attempt to identify the fundamental conceptual 
        -2   \           /
     A         4 - 5 - 6
 
-_Disclaimer. 1: The following statements are my own, not related to any organization I belong to or work for. 2: This is not a scientific publication to start a discussion. I write flexible information systems, some of them open source. These concepts are behind the architecture and code I create, necessary to understand but could be hard to "reverse engineer" from them. So, I compiled this "in a nutshell" version but will not argue about it. Use your time to write better systems to solve problems that I can't._
+_Disclaimer. 1: The following statements are my own, not related to any organization I belong to or work for. 2: This is not a scientific publication to start a discussion. I write flexible information systems, some of them open source. These concepts are behind the architecture and code I create, necessary to understand but could be hard to "reverse engineer" from them. 3: I only touch related areas like the relationship of knowledge, language and text, or between learning and natural human motivations, without detailed explanations. This is a deliberately oversimplified, "in a nutshell" summary of some abstract goals behind the codes._
 
 # Level 0 - Standard information systems
+
+In "programming as we know it", we have a programming language that allows us to put text labels on memory segments (both code and data) and refer to them from text files that control the access to them. Text, by nature, is a persistent snapshot of knowledge at any given time, coders generally ask for proper specifications that they translate to data structures and algorithms - there is no "learning" involved at this point. When our understanding or the external systems change, the text becomes obsolete and must be updated, recompiled, tested etc. 
+
+Change is inevitable in any live environment, and the standard tools we use to create the information system limit our ability to follow the target system. This is the opposite of learning, the older the system, the more obsolete it is, the more people want to start it from scratch again. That is level 0.
 
 # Improving Data Structures
 
