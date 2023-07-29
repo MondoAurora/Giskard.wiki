@@ -25,6 +25,8 @@ Change is inevitable in any live environment, and the standard tools we use to c
 
 # Improving Data Structures
 
+To follow changes in the structure of the data, the first realization is that using the natural source code representation is harmful. Of course, the class and function definition must be updated, but the real problem is that in order to access the data values, all calling codes use the existing constructs. Refactoring is painful even in a monolithic system, but if the updated module is public and used by unknown parties... well, they will have a problem. A fundamentally different approach is needed.
+
 ## Level 1 - Configurable Metadata
 
 ## Level 2 - Learning Metadata Runtime
