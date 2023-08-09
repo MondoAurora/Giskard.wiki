@@ -31,20 +31,28 @@ To follow changes in the structure of the data, the first realization is that us
 
 The first hint is that when you design the data structures and functions of your information system, you don’t need a programming language. You can completely describe those structures on a whiteboard, a specification, or in any existing system design tool like an UML editor. 
 Then, you must translate those structures to command in often multiple environments (backend and frontend programming languages, database and web API declarations, swagger files, etc.)
+
 Or… keep all that information in a configuration environment because it is a quite simple graph: tokens, data types, relations, multiplicity. You can create a runtime that behaves according to a UML description, without translating it to another text format. Of course, you will need to use the tokens in a source code, but you can change the data structure or store it externally (like in a JSON file), not in source code (write, compile, deploy).
+
 The bonus of this approach is that you can do your “housekeeping”: persistence, serialization, validation, etc. based on that configuration, above the level of the current target language(s) and platform(s). This is what you get from an environment with runtime type information, reflection, or a dynamically typed language.
 
 ## Level 2 - Learning Metadata Runtime
 
 With level 1, the data structure and function definitions (actually, a function parameter list can be considered a type, the function is called with a configured instance of that type) are in configuration.
+
 The next step is if your system builds this configuration on the fly, from the data it handles. There are various existing metadata description sources, like you can query them from a database, read an XSD schema definition, a swagger file, etc. In other cases, the information is bundled together with the data, like in an XML file: namespaces, tags, attributes. In a JSON file you have the attributes but no explicit metadata (but there are extensions like JSON:API), you can have CSV files where you may have column names and can guess the data types, etc.
+
 The point is: your running system can learn the meta information of the data it handles. Of course, this further decreases the significance of coded algorithms because you don’t know even the data structures when you write and compile your code. However, the housekeeping can still be strong, tools like a database manager, spreadsheet editor or diagram generator works the same way: they don’t know the data structures at compile time. With an embedded script executor, you can create a complete data management system on this level.
 
 ## Level 3 - Self-contained Metadata
 
 Until this point, the system consists of a runtime environment that allows explicit loading, or on-the-fly learning of metadata and handle object instances and attributes according to the metadata. It allows creating housekeeping components that work purely based on the on-the-fly knowledge, probably using additional custom configurations.
+
 However, the runtime itself is a kind of housekeeping, with its own metadata: the types and attributes that describe types, attributes, etc. This meta-meta information can be handled the same way as any other, saved and loaded from external configuration. The only problem is that the code of the runtime is necessary to boot the system, therefore, a direct connection must be created between the meta configuration and the token objects that the runtime source refers to. This code must be generated from the current configuration and compiled with the runtime algorithm.
-For this price, the runtime is self-contained, a sufficient meta-meta solution is completely portable between languages and platforms. Any system that can be described by these meta-meta object set can be loaded and executed on any platform that has the runtime implemented. Similarly, the data and function structure of those systems can be changed without compilation and deployment; the side effects may be covered in the configuration of the housekeeping components. This last limitation leads to the next section.
+
+For this price, the runtime is self-contained, a sufficient meta-meta solution is completely portable between languages and platforms. Any system that can be described by these meta-meta object set can be loaded and executed on any platform that has the runtime implemented. Similarly, the data and function structure of those systems can be changed without compilation and deployment; the side effects may be covered in the configuration of the housekeeping components.
+
+_This last limitation leads to the next section..._
 
 # Improving Algorithms
 
