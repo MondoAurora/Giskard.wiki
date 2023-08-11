@@ -96,7 +96,7 @@ The environment is completed by a native platform/language connector that allows
 
 > We now ask the question, ‘What will happen when a machine takes the part of A in this game?’ Will the interrogator decide wrongly as often when the game is played like this as he does when the game is played between a man and a woman? These questions replace our original, ‘Can machines think?’
 
-This is the definition of the imitation game from [Alan Turing's 1950 article](https://academic.oup.com/mind/article/LIX/236/433/986238), followed by a meticulous proof that over time, a machine will surely be able to fool the interrogator who will not be able to tell a human and a machine apart - _no matter if that machine can think or not._ Because _the imitation game does not answer_ the question if machines can think (due to the lack of scientific definition of those words) but _replaces it_ with one that Turing at least could properly answer with 'yes'.
+This is the definition of the imitation game from [Alan Turing's 1950 article](https://academic.oup.com/mind/article/LIX/236/433/986238), followed by a meticulous proof that over time, a machine will surely be able to fool the interrogator who will not be able to tell a human and a machine apart better than a man from a woman - _no matter if that machine can think or not._ Because _the imitation game does not answer_ the question if machines can think (due to the lack of scientific definition of those words) but _replaces it_ with one that at least scientifically meaningful and Turing could confidently answer with 'yes'.
 
 # Below zero
 
