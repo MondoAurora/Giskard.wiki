@@ -56,13 +56,31 @@ _This last limitation leads to the next section..._
 
 # Improving Algorithms
 
-## Level 4 - Process Graph
+Algorithms provide a controlled way to change the state of a system represented by data, they are like a recipe to execute on some raw materials to create a meal. They can be either monolithic or “spaghetti”, when one huge recipe contains all activities (like, explaining all even how to use a knife to chop the meat); or modular (like, “bake it in the oven on 120 degrees for 15 minutes”), but in this case you need a lot of extra information and embedded experience (is that degree Fahrenheit or Celsius, what pan you can use in the oven, in my oven 10 minutes baking is enough, etc.)
 
-## Level 5 - Flat Execution
+Modular systems in general are easier to maintain but the interaction between the components must be properly managed, hence you have recipes for that as well called “design patterns”. The first level of that modularity is creating “global” functions, thus encapsulating a specific activity (like, querying the system clock or give a warning signal), another is to create “service objects” that contain a set of closely related functions and even state of a service (like, a complex user interface or a live connection with a database).
+
+Using the improvements in the previous sections, the metadata of both the parameter list of all functions, and the state of a service object can be handled (stored or updated) the same way as “pure data” objects. Source code (and compiled binary executable modules) only there to access this data and implement the required functionality in the current programming language and chosen tools. The following steps start from here.
+
+## Level 4 - Dialog Graph
+
+Following the analogy of moving from one super-recipe to a modular approach, any activity can be modeled as an abstract graph of “materials” and “agents”. Each agent encapsulates one specific activity that it can execute if all required input materials are given in the required quantity and creates some “artificial material” that is either the result of the whole activity or input material of other agents.
+
+A truly modular information system consists of a properly configured set of agents and data objects between them. The agent “listens to” one of more data objects; combines their content with its own state and static configuration to update other data objects that it “commits” when done. When a data object is committed, its listeners are activated. The important difference between traditional modular programming is that the agents don’t “know”: never call functions or change state of each other; they are completely self-contained by their configuration, state, input, and output data. Building a required service means creating their cooperation in a form of “Dialog”, a reactive model of the system behavior, a “white box” from the perspective of the interaction among the agents.
+
+The system builder sees all the affected data and responsible for matching them, probably using references and plain converters along the way to align the terminology used by the different agents. Consequentially, replacing agents, plugging loggers and validators into the process flow, etc. – or following the changes in the used terminologies is transparent. The implementation dependency among agents is zero. You only need the same runtime that can execute the dialog, and the implementation of all agents that encapsulate one specific service (a web server, a log collector, serializer, persistent storage, GUI environment, etc.). Your actual system is built upon these agents and above any platform or programming language. 
+
+## Level 5 - Process Flow
+
+The previous level relies on a “black box” model of the agents, we just assume that they will do the required activities on the related data or external services. Technically, programmers write the source codes and build dynamic libraries that the runtime can load and use. The runtime solves the integration of these modules, but when the local module metadata (data structures, functions) change, these modules must be updated and recompiled.
+
+The next step is understanding that the algorithm inside any agent can be fully described by a workflow that consists of data access, calculations, function calls and flow control operations. The programmer translates this to the code text only to send it to the compiler or interpreter that builds the graph back from the text to generate the instructions that the current platform can execute. Eliminating this text roundtrip allows a totally transparent system creation: the primary form of any algorithm is its fully configured workflow graph that the runtime can execute directly (thus having the ability of changing the algorithm on-the-fly) or generate the source code and build the executable binary from it (for better performance).
+
+This level depends on the target environment as it must activate local service providers like a database connector or web server, therefore, it must be created for them. However, it isolates these details from the upper layers while maintaining the total transparency of the solution. Following the changes of the data structures means updating the data references in the workflow.
 
 ## Level 6 - Self-contained Runtime
 
-# Level 7 - You name it
+# Level 7 - A Thinking Machine
 
 # The (long...) tail
 
