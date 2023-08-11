@@ -76,13 +76,19 @@ The previous level relies on a “black box” model of the agents, we just assu
 
 The next step is understanding that the algorithm inside any agent can be fully described by a workflow that consists of data access, calculations, function calls and flow control operations. The programmer translates this to the code text only to send it to the compiler or interpreter that builds the graph back from the text to generate the instructions that the current platform can execute. Eliminating this text roundtrip allows a totally transparent system creation: the primary form of any algorithm is its fully configured workflow graph that the runtime can execute directly (thus having the ability of changing the algorithm on-the-fly) or generate the source code and build the executable binary from it (for better performance).
 
-This level depends on the target environment as it must activate local service providers like a database connector or web server, therefore, it must be created for them. However, it isolates these details from the upper layers while maintaining the total transparency of the solution. Following the changes of the data structures means updating the data references in the workflow.
+This level depends on the target environment as it must activate local service providers like a database connector or web server via custom workflows. However, they isolate the implementation details from the abstract agent definition while maintaining the total transparency of the solution, and you can follow changes of the data structures by updating the data references in the workflow.
 
 ## Level 6 - Self-contained Runtime
 
+Just like with the Metadata, the algorithm runtime environment can and should be self-contained. The fundamental idea is that the runtime itself is an algorithm, can be wrapped into a few agents in source code. In this case, they can also be created as a proper set of workflows and dialogs from which the equivalent source codes can be generated.
+
+The absolute core are the agents that provide 1: the configurative metadata and data management: instance, attribute and relation management, 2: the listening and activation mechanisms behind the dialog graphs and 3: loading binary modules and creating agent instances. However, a broader environment contains reference implementation of complex agents like serialization (for storing local configuration and data and interaction between multiple independent nodes like a backend server and a client-facing frontend), user interface, persistence (like a database), etc. Any actual system can rely on these components or implement compatible ones for better performance or more sophisticated external services.
+
+The environment is completed by a native platform/language connector that allows source code generation, compilation, building and debugging. In this way, the system can generate itself completely on its current platform, or with parallel components, on multiple platforms.
+
 # Level 7 - A Thinking Machine
 
-# The (long...) tail
+# Below zero
 
 ## Level -1 - Algorithmic code generation
 
