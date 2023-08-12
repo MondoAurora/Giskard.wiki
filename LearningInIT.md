@@ -122,6 +122,12 @@ On Level -1, these texts are the primary form of the system (source codes, schem
 
 ## Level -2 - Adaptation
 
+The current, very popular area is called Machine Learning, where an information system mimics a target system so complicated that we can’t provide rules for that behavior.
+
+We use a very simple but general information system, a complex neural network, feed it with the current operation of the target system and goals (desired or expected value of some of the attributes) to achieve. The neural network adapts to this scenario and then used to generate the goal attributes. Due to its general nature, the neural network-based tools can be used in any scenario, from anomaly detection to labeling, image recognition or text generation. These areas are extremely hard to handle with traditional information system building.
+
+There are issues with this approach like we can’t know when it will fail, how it would behave in a fundamentally new environment or that it will never look beyond the original evaluations. But in this context, the worst is that this process is not learning, but… adaptation. This does not help us understand the target system better, nor to find mistakes in our assumptions and rules, nor finding new goals. _That_ would be learning.
+
 ## Level -3 - Code Language Models
 
 # Conclusions (much less technical)
