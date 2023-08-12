@@ -15,7 +15,7 @@ The following "Fish Model" is an attempt to identify the fundamental conceptual 
        -2   \           /
     A         4 - 5 - 6
 
-_Disclaimer. 1: The following statements are my own, not related to any organization I belong to or work for. 2: This is not a scientific publication to start a discussion. I write flexible information systems, some of them open source. These concepts are behind the architecture and code I create, necessary to understand but could be hard to "reverse engineer" from them. 3: I only touch related areas like the relationship of knowledge, language and text, or between learning and natural human motivations, without detailed explanations. This is a deliberately oversimplified, "in a nutshell" summary of some abstract goals behind the codes._
+_Disclaimer. 1: The following statements are my own, not related to any organization I belong to or work for. 2: This is not a scientific publication to start a discussion. I write flexible information systems, some of them open source. These concepts are behind the architecture and code I create, necessary to understand but could be hard to "reverse engineer" from them. 3: I only touch related areas like the relationship of knowledge, language and text, or between learning and natural human motivations, without detailed explanations. This is a deliberately oversimplified, "in a nutshell" summary of some abstract goals behind the codes. 4: If any time it still gets too complicated or boring, just jump to the Conclusions at the end._
 
 # Level 0 - Standard information systems
 
@@ -96,7 +96,13 @@ The environment is completed by a native platform/language connector that allows
 
 > We now ask the question, ‘What will happen when a machine takes the part of A in this game?’ Will the interrogator decide wrongly as often when the game is played like this as he does when the game is played between a man and a woman? These questions replace our original, ‘Can machines think?’
 
-This is the definition of the imitation game from [Alan Turing's 1950 article](https://academic.oup.com/mind/article/LIX/236/433/986238), followed by a meticulous proof that over time, a machine will surely be able to fool the interrogator who will not be able to tell a human and a machine apart better than a man from a woman - _no matter if that machine can think or not._ Because _the imitation game does not answer_ the question if machines can think (due to the lack of scientific definition of those words) but _replaces it_ with one that at least scientifically meaningful and Turing could confidently answer with 'yes'.
+This is the definition of the imitation game from [Alan Turing's 1950 article](https://academic.oup.com/mind/article/LIX/236/433/986238), followed by a meticulous proof that over time, a machine will surely be able to fool the interrogator who will not be able to tell a human and a machine apart better than a man from a woman - _no matter if that machine can think or not._ Because the imitation game _does not answer the question if machines can think_ (due to the lack of precise, objective and agreed definition of those words) but _replaces it_ with one that at least scientifically meaningful and Turing could confidently answer with 'yes'.
+
+A personal note here. _We talk about Alan Turing!_ This guy was stubborn enough to keep asking ‘what is computation?’ until he came up with a mathematical formula, the Turing Machine (TM) to describe and execute any algorithm that has mathematical definition. He also went on showing that a single, special TM can contain all possible TMs, therefore this Universal Turing Machine is the only one we must create to address any problem mathematics can describe – although it may run forever. See also, singularity. This person would not waste his time on defining a technical task to solve in a 'quarterly review of psychology and philosophy' – but rather the opposite: proving that playing the imitation game is futile and dangerous. The real challenge of this article is hidden in plain sight: _give a proper definition of ‘machine’ and ‘think’ on par with the UTM_ so that you can address the original question instead of a pointless, anthropomorph or popularity-based approach towards science and engineering.
+
+An information system that uses a self-contained metadata structure and a runtime that is equivalent with any information system that we can create using Turing-complete programming languages, is a sufficient, constructive definition of ‘machine’. The state of this machine is represented by a network of knowledge items that hold information as the values of properly defined attributes; the algorithms can access and change any piece of information in this network, which is a proper description of ‘thinking’. The self-contained nature of both the metadata and algorithm ensures that we can store and manage our knowledge of any system that we can objectively and precisely describe, see also the definition of ‘transferrable knowledge’ by JCR Licklider. In short, this is a proper, constructive form of Artificial General Intelligence. _(Of course, I am not there yet, I only have a good enough level 3 and various partial implementations of 4, 5, 6 components, but see no blocker issue with any of them. However, this area is dominated by the streetlight effect, so I continue my research in the background, behind paying jobs in the past 20+ years.)_
+
+Bonus: emergence in real life, outside the fairy tale / thriller hypes. This system is fully transparent to itself, there is no boundary of human-only source codes and activities. The knowledge is represented by graphs that can be tested for purity and performance, optimized by graph algorithms, just like human thinking can be modelled by pruning and optimizing our knowledge structures (yet in a much less transparent environment). With the extended version of the runtime that contains code generation and building, this system has no limit to improve and rebuild itself. Before coming up with the bogeyman hype of Artificial Superintelligence, even a properly selected bookshelf is more “intelligent” than any individual human being: we are not made to reliably store and manage huge amount information at any given moment. However, this system can reliably handle and even automatically improve a transparent (therefore, explainable) ”model of everything”, helping us to understand the world better, identify root causes beyond our natural motivations, intellectual limitations, idea bubbles and comfort zones. The very reason information systems were invented for, see [As We May Think by Vannevar Bush, 1945 July](https://cdn.theatlantic.com/media/archives/1945/07/176-1/132407932.pdf) and detailed by [JCR Licklider, Libraries of the Future, 1965](https://mitpress.mit.edu/9780262120166/libraries-of-the-future/).
 
 # Below zero
 
@@ -106,4 +112,11 @@ This is the definition of the imitation game from [Alan Turing's 1950 article](h
 
 ## Level -3 - Code generated by language models
 
-# What's the point in all this?
+# Conclusions (much less technical)
+
+## Evolution and Intelligence
+
+## Understanding the World
+
+## Artificial Intelligence 
+
