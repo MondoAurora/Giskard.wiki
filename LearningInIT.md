@@ -23,7 +23,9 @@ _Disclaimer._
 
 # Level 0 - Standard information systems
 
-In "programming as we know it", we have a programming language that allows us to put text labels on memory segments (both code and data) and refer to them from text files that control the access to them. Text, by nature, is a persistent snapshot of knowledge at any given time, coders generally ask for proper specifications that they translate to data structures and algorithms - there is no "learning" involved at this point. When our understanding or the external systems change, the text becomes obsolete and must be updated, recompiled, tested etc. 
+In "programming as we know it", we have a programming language that allows us to put text labels on memory segments (both code and data) and refer to them from text files that control the access to them.
+
+Text, by nature, is a persistent snapshot of knowledge at any given time, coders generally ask for proper specifications that they translate to data structures and algorithms - there is no "learning" involved at this point. When our understanding or the external systems change, the text becomes obsolete and must be updated, recompiled, tested etc. 
 
 Change is inevitable in any live environment, and the standard tools we use to create the information system limit our ability to follow the target system. This is the opposite of learning, the older the system, the more obsolete it is, the more people want to start it from scratch again. That is level 0.
 
@@ -129,6 +131,14 @@ We use a very simple but general information system, a complex neural network, f
 There are issues with this approach like we can’t know when it will fail, how it would behave in a fundamentally new environment or that it will never look beyond the original evaluations. But in this context, the worst is that this process is not learning, but… adaptation. This does not help us understand the target system better, nor to find mistakes in our assumptions and rules, nor finding new goals. _That_ would be learning.
 
 ## Level -3 - Code Language Models
+
+The combination of level -1 and -2 comes the realization that programming is just a perfect translation of a request to a running source code in a selected programming language. Let’s assume that the millions of programmers have already done all possible translations and all that is available freely in public code repositories, discussions, tutorials, and samples. Let’s have a neural net adapt to it so that giving it the proper keywords it will pop up the most popular solution to it. Copy-paste these segments into a common project and we have a “tried and true” running system.
+
+Of course, there are quite a few issues with this approach. The quality of the network depends on the size and reliability of the training set, so it probably can generate quite good Java Swing GUIs – but the newer languages where the solutions depend on constantly changing modules linked by dependency managers like Maven, the size (and quality) of the compatible sample gets lower. The quality of the response also decreases with the complexity of the question, the best answers are available to problems that the “programmer” should have learned during his/her multi-year training at a proper university. That begs the question if the primary use is passing a tech interview and rule out a rival who thinks about the question and comes up with an answer outside the comfort zone of the evaluator. Similarly, the most popular, copy-pasted solutions are the mediocre, easy-to-understand ones; those that contain any human ingenuity are filtered out as an exception. The AI crawlers collect knowledge from tutorials, professional portals, etc. and provide a copy-paste-ready solution, so that less and less people turn to those sources, interact with more experienced professionals, let alone, read professional technical materials, pass exams by actual knowledge, or accept failures.
+
+The real problem in this context is that AI can generate codes from multiple solutions to the same problem, indicating that we failed to create properly modular and reusable environment. A generic algorithm like quick sort is defined by its workflow graph, that is the implementation of the algorithm, nobody has to write it in any platform. All functions related to dates should exist in one instance, as a workflow with some parameters (like holidays in 2023 in a specified country). If we know the metadata of a system, the complete management interface can be generated on-the-fly, without coding. And so on… The fact that we use language models to generate code means that our industry accepted its own failure, thinks that building an information system is too complex for humans and gave up on learning.
+
+_Of course, I have no chance to change this momentum because it is comfortable for the participants and profitable for the “product people”, this is just a minority report for the record._
 
 # Conclusions (much less technical)
 
