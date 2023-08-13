@@ -154,5 +154,18 @@ A global civilization inevitably has enough power to destroy itself, the only ch
 
 ## Understanding the World
 
-## Artificial Intelligence 
+First, it is not possible for any individual or group to understand the world as is. Not only because of the sensory and cognitive limitations but the fact that we must build a coherent model of the world in our minds using a current terminology that we continuously change as our scientific knowledge improves (see also, Gödel). What we really aim for is a satisfactory equilibrium between practical, usable knowledge that we can use to predict and control our environment and some kind of faith that fills the gaps, be it a religion or “believing in science”. Until the end of the cold war, each side needed to find and train the best minds with reliable knowledge to build usable weapons. Since then, the feeling of “global existential struggle between equal forces” disappeared, the result is explained as the behavioral sink (John B Calhoun), we are amusing ourselves to death (Neil Postman). The ever-increasing bandwidth, the ever-present connection, the diminishing distance between real and fake information (text, image, video) put each one of us in a situation that our brain is not prepared for: too much information, too little meaning and trust, no sense of power to change anything.
+
+The 90/9/1 rule
+
+Trust and abuse
+
+## Augmented Intelligence
+
+Original goals
+
+Neural nets adapt to current situation
+
+Who is learning?
+
 
