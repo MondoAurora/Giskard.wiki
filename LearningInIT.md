@@ -21,7 +21,7 @@ _Disclaimer._
 3. _I only touch related areas like the relationship of knowledge, language and text, or between learning and natural human motivations, without detailed explanations. This is a deliberately oversimplified, "in a nutshell" summary of some abstract goals behind the codes._
 4. _If any time it still gets too complicated or boring, just jump to the Conclusions at the end._
 
-# Level 0 - Standard information systems
+# Level 0: Standard information systems
 
 In "programming as we know it", we have a programming language that allows us to put text labels on memory segments (both code and data) and refer to them from text files that control the access to them.
 
@@ -33,7 +33,7 @@ Change is inevitable in any live environment, and the standard tools we use to c
 
 To follow changes in the structure of the data, the first realization is that using the natural source code representation is harmful. Of course, the class and function definition must be updated, but the real problem is that in order to access the data values, all calling codes use the existing constructs. Refactoring is painful even in a monolithic system, but if the updated module is public and used by unknown parties... well, they will have a problem. A fundamentally different approach is needed.
 
-## Level 1 - “Outsourcing” Metadata
+## Level 1: “Outsourcing” Metadata
 
 The first hint is that when you design the data structures and functions of your information system, you don’t need a programming language. You can completely describe those structures on a whiteboard, a specification, or in any existing system design tool like an UML editor. 
 Then, you must translate those structures to command in often multiple environments (backend and frontend programming languages, database and web API declarations, swagger files, etc.)
@@ -42,7 +42,7 @@ Or… keep all that information in a configuration environment because it is a q
 
 The bonus of this approach is that you can do your “housekeeping”: persistence, serialization, validation, etc. based on that configuration, above the level of the current target language(s) and platform(s). This is what you get from an environment with runtime type information, reflection, or a dynamically typed language.
 
-## Level 2 - Learning Metadata Runtime
+## Level 2: Learning Metadata Runtime
 
 With level 1, the data structure and function definitions (actually, a function parameter list can be considered a type, the function is called with a configured instance of that type) are in configuration.
 
@@ -50,7 +50,7 @@ The next step is if your system builds this configuration on the fly, from the d
 
 The point is: your running system can learn the meta information of the data it handles. Of course, this further decreases the significance of coded algorithms because you don’t know even the data structures when you write and compile your code. However, the housekeeping can still be strong, tools like a database manager, spreadsheet editor or diagram generator works the same way: they don’t know the data structures at compile time. With an embedded script executor, you can create a complete data management system on this level.
 
-## Level 3 - Self-contained Metadata
+## Level 3: Self-contained Metadata
 
 Until this point, the system consists of a runtime environment that allows explicit loading, or on-the-fly learning of metadata and handle object instances and attributes according to the metadata. It allows creating housekeeping components that work purely based on the on-the-fly knowledge, probably using additional custom configurations.
 
@@ -68,7 +68,7 @@ Modular systems in general are easier to maintain but the interaction between th
 
 Using the improvements in the previous sections, the metadata of both the parameter list of all functions, and the state of a service object can be handled (stored or updated) the same way as “pure data” objects. Source code (and compiled binary executable modules) only there to access this data and implement the required functionality in the current programming language and chosen tools. The following steps start from here.
 
-## Level 4 - The Motherboard: Dialog Graph
+## Level 4: The Motherboard: Dialog Graph
 
 Following the analogy of moving from one super-recipe to a modular approach, any activity can be modeled as an abstract graph of “materials” and “agents”. Each agent encapsulates one specific activity that it can execute if all required input materials are given in the required quantity and creates some “artificial material” that is either the result of the whole activity or input material of other agents.
 
@@ -76,7 +76,7 @@ A truly modular information system consists of a properly configured set of agen
 
 The system builder sees all the affected data and responsible for matching them, probably using references and plain converters along the way to align the terminology used by the different agents. Consequentially, replacing agents, plugging loggers and validators into the process flow, etc. – or following the changes in the used terminologies is transparent. The implementation dependency among agents is zero. You only need the same runtime that can execute the dialog, and the implementation of all agents that encapsulate one specific service (a web server, a log collector, serializer, persistent storage, GUI environment, etc.). Your actual system is built upon these agents and above any platform or programming language. 
 
-## Level 5 - The Microchips: Workflows
+## Level 5: The Microchips: Workflows
 
 The previous level relies on a “black box” model of the agents, we just assume that they will do the required activities on the related data or external services. Technically, programmers write the source codes and build dynamic libraries that the runtime can load and use. The runtime solves the integration of these modules, but when the local module metadata (data structures, functions) change, these modules must be updated and recompiled.
 
@@ -84,7 +84,7 @@ The next step is understanding that the algorithm inside any agent can be fully 
 
 This level depends on the target environment as it must activate local service providers like a database connector or web server via custom workflows. However, they isolate the implementation details from the abstract agent definition while maintaining the total transparency of the solution, and you can follow changes of the data structures by updating the data references in the workflow.
 
-## Level 6 - Self-contained Runtime
+## Level 6: Self-contained Runtime
 
 Just like with the Metadata, the algorithm runtime environment can and should be self-contained. The fundamental idea is that the runtime itself is an algorithm, can be wrapped into a few agents in source code. In this case, they can also be created as a proper set of workflows and dialogs from which the equivalent source codes can be generated.
 
@@ -92,7 +92,7 @@ The absolute core are the agents that provide 1: the configurative metadata and 
 
 The environment is completed by a native platform/language connector that allows source code generation, compilation, building and debugging. In this way, the system can generate itself completely on its current platform, or with parallel components, on multiple platforms.
 
-# Level 7 - A Thinking Machine
+# Level 7: A Thinking Machine
 
 > I PROPOSE to consider the question, ‘Can machines think?’ This should begin with definitions of the meaning of the terms ‘machine’ and ‘think’. The definitions might be framed so as to reflect so far as possible the normal use of the words, but this attitude is dangerous. If the meaning of the words ‘machine’ and ‘think’ are to be found by examining how they are commonly used it is difficult to escape the conclusion that the meaning and the answer to the question, ‘Can machines think?’ is to be sought in a statistical survey such as a Gallup poll. But this is absurd. Instead of attempting such a definition I shall replace the question by another, which is closely related to it and is expressed in relatively unambiguous words.
 
@@ -114,7 +114,7 @@ Bonus: emergence in real life, outside the fairy tale / thriller hypes. This sys
 
 This was a quick journey from today’s “state of the art” coding to AGI by moving towards a flexible general software architecture that embraces the learning process all along the way: design, implement, deploy, maintain, refactor, and finally recycle an information system. There are some commonly known tools, and experiments of making information system building more efficient that were not mentioned above. That is because they do not point to the right direction according to my understanding and experience, and despite all efforts and apparent benefits, they only make the situation worse. For the sake of clarity, here are the three major ones.
 
-## Level -1 - Automation
+## Level -1: Automation
 
 The text files and configurations needed to create an information system are redundant, repetitive representation of the same knowledge and it is sensitive of various human errors. Why not automate them? Generate Java source from XSD schema definitions or SQL table scripts! Use source code annotations or pre-compilers to generate codes, scripts, web server configurations! Generate all these directly from UML diagrams! This is like realizing that we are going in the wrong direction, so let’s go faster to get over it.
 
@@ -122,7 +122,7 @@ This critique seems to be against the advanced Level 3 and 6 tooling that also c
 
 On Level -1, these texts are the primary form of the system (source codes, schema definitions, table scripts, server, and deployment configurations, etc.), initially generated but then tweaked by gurus. In other scenarios, programmers must learn the extra magic of the selected tools like annotations to create the ORM mapping and query capabilities, web service entry points, etc. and hope that they can solve all custom request with the required performance.
 
-## Level -2 - Adaptation
+## Level -2: Adaptation
 
 The current, very popular area is called Machine Learning, where an information system mimics a target system so complicated that we can’t provide rules for that behavior.
 
@@ -130,13 +130,13 @@ We use a very simple but general information system, a complex neural network, f
 
 There are issues with this approach like we can’t know when it will fail, how it would behave in a fundamentally new environment or that it will never look beyond the original evaluations. But in this context, the worst is that this process is not learning, but… adaptation. This does not help us understand the target system better, nor to find mistakes in our assumptions and rules, nor finding new goals. _That_ would be learning.
 
-## Level -3 - Code Language Models
+## Level -3: Code Language Models
 
 The combination of level -1 and -2 comes the realization that programming is just a perfect translation of a request to a running source code in a selected programming language. Let’s assume that the millions of programmers have already done all possible translations and all that is available freely in public code repositories, discussions, tutorials, and samples. Let’s have a neural net adapt to it so that giving it the proper keywords it will pop up the most popular solution to it. Copy-paste these segments into a common project and we have a “tried and true” running system.
 
 Of course, there are quite a few issues with this approach. The quality of the network depends on the size and reliability of the training set, so it probably can generate quite good Java Swing GUIs – but the newer languages where the solutions depend on constantly changing modules linked by dependency managers like Maven, the size (and quality) of the compatible sample gets lower. The quality of the response also decreases with the complexity of the question, the best answers are available to problems that the “programmer” should have learned during his/her multi-year training at a proper university. That begs the question if the primary use is passing a tech interview and rule out a rival who thinks about the question and comes up with an answer outside the comfort zone of the evaluator. Similarly, the most popular, copy-pasted solutions are the mediocre, easy-to-understand ones; those that contain any human ingenuity are filtered out as an exception. The AI crawlers collect knowledge from tutorials, professional portals, etc. and provide a copy-paste-ready solution, so that less and less people turn to those sources, interact with more experienced professionals, let alone, read professional technical materials, pass exams by actual knowledge, or accept failures.
 
-The real problem in this context is that AI can generate codes from multiple solutions to the same problem, indicating that we failed to create properly modular and reusable environment. A generic algorithm like quick sort is defined by its workflow graph, that is the implementation of the algorithm, nobody has to write it in any platform. All functions related to dates should exist in one instance, as a workflow with some parameters (like holidays in 2023 in a specified country). If we know the metadata of a system, the complete management interface can be generated on-the-fly, without coding. And so on… The fact that we use language models to generate code means that our industry accepted its own failure, thinks that building an information system is too complex for humans and gave up on learning.
+The real problem in this context is that AI can generate codes from multiple solutions to the same problem, indicating that we failed to create properly modular and reusable environment. A generic algorithm like quick sort is defined by its workflow graph, that is the implementation of the algorithm, nobody has to write it in any platform. All functions related to dates should exist in one instance, as a workflow with some parameters (like holidays in 2023 in a specified country). If we know the metadata of a system, the complete management interface can be generated on-the-fly, without coding. And so on… The fact that we use language models to generate code means that our industry accepted its own failure, concluded that building information systems is too complex for humans and gave up on learning.
 
 _Of course, I have no chance to change this momentum because it is comfortable for the participants and profitable for the “product people”, this is just a minority report for the record._
 
